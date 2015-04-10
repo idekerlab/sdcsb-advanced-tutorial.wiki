@@ -15,6 +15,7 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 * Basic Python - Just basics, such as built-in data types, conditional statements and loops.
 
 ### System Requirements
+### IMPORTANT: You should install all of the required software BEFORE the meeting.  If you have any problem to install those, please send me an email (kono ucsd edu).  
 
 * Mac OS X Mavericks or newer
 * Windows 7 or 8 (64 bit version ONLY)
