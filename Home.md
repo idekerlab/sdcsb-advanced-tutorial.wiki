@@ -24,7 +24,7 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 * Some experience with Cytoscape
 * Basic Python
     * Just basics, such as built-in data types, conditional statements and loops.
-    * We will use Python as an example programming language to control Cytoscape, but most of the concepts are universal, i.e. language-agnostic.
+    * __We will use Python as an example programming language to control Cytoscape, but most of the concepts are universal, i.e. language-agnostic__.
 
 ### System Requirements
 ### IMPORTANT: You should install all of the required software BEFORE the meeting.  If you have any problem to install those, please send me an email (kono ucsd edu).  
