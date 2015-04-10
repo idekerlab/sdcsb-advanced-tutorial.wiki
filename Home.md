@@ -3,10 +3,10 @@
 # Welcome to SDCSB Cytoscape Advanced Tutorial
 This is an introduction page for the [SDCSB Cytoscape Advanced Tutorial](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/).
 
-### 4/17/2015 (Friday) 1:30 - 3:00PM
+### 4/17/2015 (Friday) 1:30PM - 3:00PM
 
 ## Target Audience
-This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015](https://github.com/idekerlab/vizbi-2015).  If you have some experience with Cytoscape, and are interested in driving Cytoscape from external tools or scripts, this is the right course for you.
+This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015](https://github.com/idekerlab/vizbi-2015).  __The goal of this course is learning how to use Cytoscape from external tool such as [IPython Notebook](http://ipython.org/notebook.html) to make your data visualization workflow reproducible__.  If you have some experience with Cytoscape, and are interested in driving Cytoscape from external tools or scripts, this is the right course for you.
 
 ### Prerequisites
 * Some experience with Cytoscape
