@@ -1,11 +1,13 @@
 ![](http://sdcsb.ucsd.edu/wp-content/themes/sdcsb_theme/images/sdcsb_logo.png)
 
 # Welcome to SDCSB Cytoscape Advanced Tutorial
+### 4/17/2015 (Friday) 1:30PM - 3:00PM
+
 This is an introduction page for the [SDCSB Cytoscape Advanced Tutorial](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/).
 
-### [Register Here](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/)
+### [Please visit here to register](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/)
 
-### 4/17/2015 (Friday) 1:30PM - 3:00PM
+----
 
 ![](http://cl.ly/aPle/jupyter-sample1.png)
 
