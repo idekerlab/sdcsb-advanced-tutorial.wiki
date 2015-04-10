@@ -10,4 +10,28 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 * Some experience with Cytoscape
 * Basic Python
 
-### Required Software
+### System Requirements
+
+* Mac OS X Mavericks or newer
+* Windows 7 or 8 (64 bit version ONLY)
+* Ubuntu (14.x highly recommended)
+
+#### Required Software
+__Important: before the tutorial session, please install the following software__
+ 
+* [Latest version of Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+* [Cytoscape 3.2.1](http://www.cytoscape.org/download.php)
+
+These are easy to install.  Simply double-click the installers and follow instructions.
+
+* Cytoscape Apps:
+    * [cyREST](http://apps.cytoscape.org/apps/cyrest)
+
+Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
+
+![](http://cl.ly/aHfT/cyrest_install.png)
+
+#### Command Line Tools
+* Docker
+* Git
+*
