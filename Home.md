@@ -3,6 +3,8 @@
 # Welcome to SDCSB Cytoscape Advanced Tutorial
 This is an introduction page for the [SDCSB Cytoscape Advanced Tutorial](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/).
 
+### [Register Here](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/)
+
 ### 4/17/2015 (Friday) 1:30PM - 3:00PM
 
 ![](http://cl.ly/aPle/jupyter-sample1.png)
