@@ -14,7 +14,7 @@ This is an introduction page for the [SDCSB Cytoscape Advanced Tutorial](http://
 ## Target Audience
 This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015](https://github.com/idekerlab/vizbi-2015).  __The goal of this course is learning how to use Cytoscape from external tool such as [IPython Notebook](http://ipython.org/notebook.html) to make your data visualization workflow reproducible__.  If you have some experience with Cytoscape, and are interested in driving Cytoscape from external tools or scripts, this is the right course for you.
 
-### Topics Covered in the Session
+### Topics
 
 ![](http://cl.ly/XohP/logo300.png)
 
