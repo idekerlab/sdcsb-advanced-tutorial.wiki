@@ -5,7 +5,7 @@
 
 This is an introduction page for the [SDCSB Cytoscape Advanced Tutorial](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/).
 
-### [Please visit here to register](http://sdcsb.ucsd.edu/cytoscape-and-network-analysis-workshop/)
+### [Please visit here to register](https://www.eventbrite.com/e/cytoscape-and-network-analysis-workshop-tickets-16257260905)
 
 ----
 
