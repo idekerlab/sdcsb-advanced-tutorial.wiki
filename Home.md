@@ -10,7 +10,7 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 
 ### Prerequisites
 * Some experience with Cytoscape
-* Basic Python
+* Basic Python - Just basics, such as built-in data types, conditional statements and loops.
 
 ### System Requirements
 
