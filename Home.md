@@ -62,7 +62,7 @@ __Please read the [Homework section in this page](https://github.com/idekerlab/c
 ### Cannot Start Docker (for Mac users)
 * Make sure you have installed Docker/boot2docker
 * Have you exported required environment variables?
+  * Type ```boot2docker shellinit``` to display those
 
 * Follow this instruction to make sure you have not skipped any important steps:
-  * 
-
+  * [Install Docker](Install-Docker)
