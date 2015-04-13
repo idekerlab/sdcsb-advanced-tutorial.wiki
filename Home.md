@@ -65,10 +65,34 @@ Note: Currently, we have an issue to install latest version of cyREST from __App
 __Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install these software packages__.
 
 ## Docker FAQ
-### Cannot Start Docker (for Mac users)
+### 1. Cannot Start Docker (for Mac users)
 * Make sure you have installed Docker/boot2docker
 * Have you exported required environment variables?
   * Type ```boot2docker shellinit``` to display those
 
 * Follow this instruction to make sure you have not skipped any important steps:
   * [Install Docker](Install-Docker)
+
+### 2. Re-create boot2docker VM
+If you get some random errors related to boot2docker, try the following to create new VM
+
+```bash
+~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker stop
+~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker delete
+~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker init
+~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker up
+Waiting for VM and Docker daemon to start...
+......................ooooooooooooooooooo
+Started.
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/ca.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/cert.pem
+Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
+
+To connect the Docker client to the Docker daemon, please set:
+    export DOCKER_HOST=tcp://192.168.59.103:2376
+    export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+    export DOCKER_TLS_VERIFY=1
+
+~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker status
+running
+```
