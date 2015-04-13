@@ -1,7 +1,9 @@
+# For Mac
+## Basic Setup
 1. [Download Installer](https://github.com/boot2docker/osx-installer/releases/tag/v1.5.0)
 1. Double-click to install
 1. Open terminal
-1. Check boot2docker is available or not:
+1. Make sure ___boot2docker___ is available on your system:
 
 ```bash
 ~  ᐅ boot2docker -v version
@@ -9,9 +11,9 @@ Boot2Docker-cli version: v1.5.0
 Git commit: ccd9032
 ```
 
-1. ```boot2docker init```
-1. ```boot2docker start```
-
+## Initialize boot2docker
+1. Type: ```boot2docker init```
+1. Type: ```boot2docker start```
 
 ```bash
 ~  ᐅ boot2docker start
@@ -28,7 +30,7 @@ To connect the Docker client to the Docker daemon, please set:
     export DOCKER_TLS_VERIFY=1
 ```
 
-1. You can also display the environment variables with the following command:
+Now you can display the environment variables with the following command:
 
 ```bash
 ~  ᐅ boot2docker shellinit
@@ -40,7 +42,16 @@ Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
     export DOCKER_TLS_VERIFY=1
 ```
 
-1. Export the variables
+The following variables are required to run boot2docker:
+
+```bash
+export DOCKER_HOST=tcp://192.168.59.103:2376
+export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+export DOCKER_TLS_VERIFY=1
+```
+
+## Export Variables
+1. Export the variables via command
 
 ```bash
 ~  ᐅ eval "$(boot2docker shellinit)"
@@ -49,9 +60,9 @@ Writing /Users/kono/.boot2docker/certs/boot2docker-vm/cert.pem
 Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
 ```
 
-OR you can add __export__ lines to your .*rc file.
+OR you can add ___export___ instructions to your RC file (.bashrc/.zshrc etc)
 
-
+## Run Sample Image
 1. Try the sample image (_hello-world_)
 
 ```bash
@@ -84,5 +95,16 @@ For more examples and ideas, visit:
 1. Try more image.  Let's try to run ubuntu image and run bash shell
 
 ```bash
-docker run -it ubuntu bash
+~  ᐅ docker run -it ubuntu bash
+Unable to find image 'ubuntu:latest' locally
+f3c84ac3a053: Pull complete
+f3c84ac3a053: Download complete
+a1a958a24818: Download complete
+9fec74352904: Download complete
+d0955f21bf24: Download complete
+511136ea3c5a: Download complete
+Status: Downloaded newer image for ubuntu:latest
+root@36eff74b2887:/#
 ```
+
+Now you can type any UNIX command to test.
