@@ -40,15 +40,15 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 ### Required Software
 __Please install ALL of the following before the session__
  
-#### Install Cytoscape
-Install Cytoscape is very straightforward.  You just need to install Java and Cytoscape.
+#### Installing Cytoscape (5 minutes)
+Installing Cytoscape is very straightforward.  You just need to install Java and then Cytoscape.
  
 * [Latest version of Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Cytoscape 3.2.1](http://www.cytoscape.org/download.php)
 
-These are easy to install.  Simply double-click the installers and follow instructions.
+Simply double-click the installers and follow the instructions.
 
-#### Cytoscape Apps
+#### Cytoscape Apps (1 minute)
 There is only one required ___App___ (formerly called Plugins) for this tutorial:
 
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
@@ -63,8 +63,8 @@ There is only one required ___App___ (formerly called Plugins) for this tutorial
 
 Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
 
-#### Create GitHub Account
-(You can skip this section if you already have one.)
+#### Create GitHub Account (10 minutes)
+(__You can skip this section if you already have one__.)
 
 The entire course materials will be uploaded to this repository.  This means you need a GitHub account to ___fork___ it.
 
@@ -74,12 +74,15 @@ GitHub has a great collection of documents for users.  Please visit their help p
 
 * [GitHub help](https://help.github.com/categories/setup/)
  
-#### Install Git
+#### Installing Git (3 minutes)
+You need git to clone the forked repository.
 
-#### Install Docker
+* [Installing Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
+
+#### Installing Docker (10 minutes)
 __Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install Docker__.  For Mac users, here is a step-by-step instruction:
 
-* [Install Docker (for Mac users)](Install-Docker)
+* [Installing Docker (for Mac users)](Install-Docker)
 
 For Windows and Linux, installation should be straightforward (I think...)
 
