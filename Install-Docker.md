@@ -30,7 +30,7 @@ To connect the Docker client to the Docker daemon, please set:
     export DOCKER_TLS_VERIFY=1
 ```
 
-Now you can display the environment variables with the following command:
+Now you can display the environment variables you need to export with the following command:
 
 ```bash
 ~  ᐅ boot2docker shellinit
@@ -51,7 +51,7 @@ export DOCKER_TLS_VERIFY=1
 ```
 
 ## Export Variables
-1. Export the variables via command
+1. Export the variables via _eval_ command
 
 ```bash
 ~  ᐅ eval "$(boot2docker shellinit)"
