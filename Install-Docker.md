@@ -108,3 +108,26 @@ root@36eff74b2887:/#
 ```
 
 Now you can type any UNIX command to test.
+
+## Check Status of Containers
+Now you are running two containers.  To check the status of your machine, type the following commands:
+
+```bash
+~  ᐅ docker ps -a
+CONTAINER ID        IMAGE                COMMAND             CREATED             STATUS                      PORTS               NAMES
+36eff74b2887        ubuntu:14.04         "bash"              10 minutes ago      Exited (0) 10 seconds ago                       goofy_pike
+3318231507fc        hello-world:latest   "/hello"            14 minutes ago      Exited (0) 14 minutes ago                       sharp_bell
+```
+
+### Remove Containers
+
+```bash
+~  ᐅ docker rm 36eff74b2887
+36eff74b2887
+```
+
+```bash
+~  ᐅ docker ps -a
+CONTAINER ID        IMAGE                COMMAND             CREATED             STATUS                      PORTS               NAMES
+3318231507fc        hello-world:latest   "/hello"            17 minutes ago      Exited (0) 17 minutes ago                       sharp_bell
+```
