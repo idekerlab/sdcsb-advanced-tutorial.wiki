@@ -62,6 +62,20 @@ Writing /Users/kono/.boot2docker/certs/boot2docker-vm/key.pem
 
 OR you can add ___export___ instructions to your RC file (.bashrc/.zshrc etc)
 
+__Sample .zshrc__
+```bash
+# For boot2docker
+export DOCKER_HOST=tcp://192.168.59.103:2376
+export DOCKER_CERT_PATH=/Users/kono/.boot2docker/certs/boot2docker-vm
+export DOCKER_TLS_VERIFY=1
+```
+
+And then reload it:
+
+```bash
+source ~/.zshrc
+```
+
 ## Run Sample Image
 1. Try the sample image (_hello-world_)
 
