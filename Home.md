@@ -37,15 +37,20 @@ This tutorial is a shorter version of [advanced Cytoscape workshop at VIZBI 2015
 * Windows 7 or 8 (64 bit version ONLY)
 * Ubuntu (14.x highly recommended)
 
-#### Required Software
-__Important: before the tutorial session, please install the following software__
+### Required Software
+__Please install ALL of the following before the session__
+ 
+#### Install Cytoscape
+Install Cytoscape is very straightforward.  You just need to install Java and Cytoscape.
  
 * [Latest version of Java 8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
 * [Cytoscape 3.2.1](http://www.cytoscape.org/download.php)
 
 These are easy to install.  Simply double-click the installers and follow instructions.
 
-* Cytoscape Apps:
+#### Cytoscape Apps
+There is only one required ___App___ (formerly called Plugins) for this tutorial:
+
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
 
 ##### How to Install cyREST
@@ -58,11 +63,25 @@ These are easy to install.  Simply double-click the installers and follow instru
 
 Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
 
-#### Command Line Tools
-* Docker
-* Git
+#### Create GitHub Account
+(You can skip this section if you already have one.)
 
-__Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install these software packages__.
+The entire course materials will be uploaded to this repository.  This means you need a GitHub account to ___fork___ it.
+
+* [Signing up for a new GitHub account](https://help.github.com/articles/signing-up-for-a-new-github-account/)
+
+GitHub has a great collection of documents for users.  Please visit their help page if you have problems.
+
+* [GitHub help](https://help.github.com/categories/setup/)
+ 
+#### Install Git
+
+#### Install Docker
+__Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install Docker__.  For Mac users, here is a step-by-step instruction:
+
+* [Install Docker (for Mac users)](Install-Docker)
+
+For Windows and Linux, installation should be straightforward (I think...)
 
 ## Docker FAQ
 ### 1. Cannot Start Docker (for Mac users)
@@ -96,3 +115,12 @@ To connect the Docker client to the Docker daemon, please set:
 ~/prog/git/sdcsb-advanced-tutorial (master ✔) ᐅ boot2docker status
 running
 ```
+
+### 3. My machine is running the notebook server on Docker, but I cannot access it
+
+If you are a Mac or Windows user, you are running Docker on boot2docker virtual machine.  To access it, you need to use the VM's IP address.  You can get it by typing the following command:
+
+```bash
+~  ᐅ boot2docker ip
+192.168.59.103
+``` 
