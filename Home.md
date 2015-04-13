@@ -87,6 +87,14 @@ __Please read the [Homework section in this page](https://github.com/idekerlab/c
 For Windows and Linux, installation should be straightforward (I think...)
 
 ## Docker FAQ
+
+### 0. First of all, why do I need Docker?
+__We use Docker for this tutorial to use identical data analysis/visualization environment for everyone__.  This means you can build your own environment if you are an experienced Python user.  You can create same IPython Notebook server using __virtualenv__.  If you prefer building data analysis environment directly on your machine, you can install the software one by one manually by reading contents of this file (and its parent):
+
+* [Dockerfile for this tutorial](https://github.com/idekerlab/vizbi-2015/blob/master/Dockerfile)
+
+You need to install about 20 python packages though...
+
 ### 1. Cannot Start Docker (for Mac users)
 * Make sure you have installed Docker/boot2docker
 * Have you exported required environment variables?
