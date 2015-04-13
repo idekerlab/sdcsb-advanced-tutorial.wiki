@@ -57,3 +57,12 @@ Note: Currently, we have an issue to install latest version of cyREST from __App
 * Git
 
 __Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install these software packages__.
+
+## Docker FAQ
+### Cannot Start Docker (for Mac users)
+* Make sure you have installed Docker/boot2docker
+* Have you exported required environment variables?
+
+* Follow this instruction to make sure you have not skipped any important steps:
+  * 
+
