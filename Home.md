@@ -48,9 +48,15 @@ These are easy to install.  Simply double-click the installers and follow instru
 * Cytoscape Apps:
     * [cyREST](http://apps.cytoscape.org/apps/cyrest)
 
-Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
+##### How to Install cyREST
+1. Start Cytoscape 3.2.1
+1. Open web browser
+1. Visit [this page](http://apps.cytoscape.org/apps/cyrest)
+1. Click ___Install___ button
 
 ![](http://cl.ly/aHfT/cyrest_install.png)
+
+Note: Currently, we have an issue to install latest version of cyREST from __App Manager__.  To install the latest one, please use the _Install_ button on the App Store page. 
 
 #### Command Line Tools
 * Docker
