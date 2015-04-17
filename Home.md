@@ -80,6 +80,15 @@ You need git to clone the forked repository.
 * [Installing Git](http://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 
 #### Installing Docker (10 minutes)
+
+## Important: If you cannot run the following command on your machine after installing Docker, please contact me as soon as possible:
+
+```
+docker run -d -p 80:8888 -v $PWD:/notebooks -e "PASSWORD=you_can_use_your_own_pw" -e "USE_HTTP=1" idekerlab/vizbi-2015
+```
+
+(You can use your own password)
+
 __Please read the [Homework section in this page](https://github.com/idekerlab/cyREST/wiki/VIZBI-2015-Tutorial) to install Docker__.  For Mac users, here is a step-by-step instruction:
 
 * [Installing Docker (for Mac users)](Install-Docker)
