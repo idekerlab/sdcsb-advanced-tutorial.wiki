@@ -144,3 +144,7 @@ If you are a Mac or Windows user, you are running Docker on boot2docker virtual 
 ~  ᐅ boot2docker ip
 192.168.59.103
 ``` 
+
+
+## Fork and Clone Repository
+If you know how to fork and clone repositories, please do so!  (but don't worry if you don't know how to do it.  I'll show you how in the workshop.)
